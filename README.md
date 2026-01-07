@@ -1,0 +1,1 @@
+This is a 010 Editor script that can parse P5R EPL/BED files without any issues. I'm sick of never being able to find this one when I need it, so I'm uploading it here.
